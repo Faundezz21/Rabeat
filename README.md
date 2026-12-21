@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.svg" alt="RabEat Logo" width="96" />
+  <img src="docs/logo.png" alt="RabEat Logo" width="120" />
 </p>
 
 # RabEat
