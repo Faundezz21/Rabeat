@@ -1,0 +1,7 @@
+# Copia este archivo como local.properties y completa tus credenciales locales
+sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+apiKey=YOUR_GEMINI_API_KEY
+RABEAT_KEY=YOUR_BACKEND_API_KEY
+RABEAT_BASE_URL=https://your-api-domain.com/api/
+REVENUECAT_KEY=YOUR_REVENUECAT_PUBLIC_SDK_KEY
+GOOGLE_WEB_CLIENT_ID=YOUR_GOOGLE_WEB_CLIENT_ID.apps.googleusercontent.com
